@@ -1,2 +1,2 @@
-# 2025_Program4_Solution
-Solution files for CSC461/561 program 4
+# prog4
+solution for program 4 (texturing) 2020
